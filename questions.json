@@ -1,0 +1,7 @@
+[
+{"id":"p5-001","part":5,"category":"品詞","text":"The manager reviewed the report ------- before the meeting.","choices":["careful","carefully","care","caring"],"answerIndex":1,"explanation":"動詞 reviewed を修飾するので副詞 carefully。"},
+{"id":"p5-002","part":5,"category":"時制","text":"Ms. Sato ------- for the company since 2020.","choices":["works","worked","has worked","will work"],"answerIndex":2,"explanation":"since があるので現在完了。"},
+{"id":"p5-003","part":5,"category":"前置詞","text":"Please submit the form ------- Friday.","choices":["by","until","since","during"],"answerIndex":0,"explanation":"期限は by。until は継続を表す。"},
+{"id":"p5-004","part":5,"category":"接続詞","text":"------- it was raining, the event was held outdoors.","choices":["Despite","Because of","Although","During"],"answerIndex":2,"explanation":"後ろが主語+動詞なので接続詞 Although。"},
+{"id":"p5-005","part":5,"category":"代名詞","text":"Employees must bring ------- own identification cards.","choices":["they","them","theirs","their"],"answerIndex":3,"explanation":"own の前は所有格 their。"}
+]

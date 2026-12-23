@@ -1,0 +1,8 @@
+:root{color-scheme:light dark;--ink:#16324f;--paper:#f4f8fb;--line:#9bb8d3}
+@media(prefers-color-scheme:dark){:root{--ink:#e3eef8;--paper:#102030;--line:#47688a}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.7}
+main{max-width:36rem;margin:auto;padding:1.5rem}
+button{display:block;width:100%;margin:.6rem 0;padding:.8rem;font:inherit;text-align:left;color:inherit;background:transparent;border:1px solid var(--line);border-radius:6px;cursor:pointer}
+button:disabled{cursor:default}
+.mark{display:inline-block;width:1.4rem;text-align:center;border:1px solid;border-radius:50%/40%;margin-right:.8rem}
+.ok{border:3px solid #23875a}.ng{border:3px dashed #c4453c}
